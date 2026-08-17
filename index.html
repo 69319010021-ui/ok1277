@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ร้านเสื้อผ้าออนไลน์ - Modern Clothes Store</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Kanit', sans-serif; }
+        body { background-color: #f8f9fa; color: #333; }
+        
+        /* Header & Navigation */
+        header { background: #111; color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        header .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; transition: 0.3s; }
+        nav a:hover { color: #e63946; }
+
+        /* Hero Banner */
+        .hero { background: #e9ecef; text-align: center; padding: 60px 20px; margin-bottom: 40px; }
+        .hero h1 { font-size: 2.2rem; margin-bottom: 10px; }
+        .hero p { color: #6c757d; font-size: 1.1rem; }
+
+        /* Product Section */
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .section-title { text-align: center; margin-bottom: 30px; font-size: 1.8rem; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+        
+        /* Product Card */
+        .product-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center; padding-bottom: 20px; transition: 0.3s; }
+        .product-card:hover { transform: translateY(-5px); }
+        .product-card img { width: 100%; height: 280px; object-fit: cover; }
+        .product-card h3 { margin: 15px 0 5px; font-size: 1.1rem; }
+        .product-card .price { color: #e63946; font-size: 1.2rem; font-weight: bold; margin-bottom: 15px; }
+        .btn-buy { background: #111; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; transition: 0.3s; }
+        .btn-buy:hover { background: #e63946; }
+
+        /* Footer */
+        footer { text-align: center; padding: 25px; margin-top: 50px; background: #111; color: #888; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CLOTHES SHOP</div>
+        <nav>
+            <a href="#">หน้าแรก</a>
+            <a href="#">สินค้าทั้งหมด</a>
+            <a href="#">ติดต่อเรา</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>คอลเลกชันใหม่ล่าสุด</h1>
+        <p>เสื้อผ้าสไตล์มินิมอล ใส่สบาย สั่งซื้อง่ายส่งตรงถึงบ้าน</p>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title">สินค้าแนะนำ</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Shirt+1" alt="เสื้อยืด">
+                <h3>เสื้อยืด Oversize</h3>
+                <p class="price">฿390</p>
+                <button class="btn-buy">สั่งซื้อสินค้า</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Shirt+2" alt="เสื้อเชิ้ต">
+                <h3>เสื้อเชิ้ตแขนยาว</h3>
+                <p class="price">฿590</p>
+                <button class="btn-buy">สั่งซื้อสินค้า</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Pants+1" alt="กางเกง">
+                <h3>กางเกงขายาวทรงสแล็ค</h3>
+                <p class="price">฿790</p>
+                <button class="btn-buy">สั่งซื้อสินค้า</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Jacket+1" alt="เสื้อแจ็คเก็ต">
+                <h3>เสื้อแจ็คเก็ตยีนส์</h3>
+                <p class="price">฿1,290</p>
+                <button class="btn-buy">สั่งซื้อสินค้า</button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Clothes Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
